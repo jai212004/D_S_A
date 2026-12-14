@@ -1,0 +1,8 @@
+questions skipped and not done
+1. sort a stack using recursion
+2. reverse a stack using recursion
+3. N queens
+4. palindrome partitioning
+5. m coloring problem
+6. sudoko solver
+7. expression add operator
